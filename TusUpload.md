@@ -46,3 +46,6 @@ Query the URL storage using the input file's fingerprint to retrieve a list of u
 Configure the upload instance to resume using the upload URL as specified in previousUpload.<br>
 The value in ```previousUploadRef``` must be an object as returned from the ```TusUpload.FindPreviousUpload()``` method.
 
+## TusIUpload.DisposeAsync()
+Dispose TusUpload
+
