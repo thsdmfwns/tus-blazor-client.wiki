@@ -20,7 +20,7 @@ A boolean indicating whether the current browser/environment has the features ne
 ## TusClient.CanStoreUrls()
 _return value :_ ```bool``` <br><br>
 
-A boolean indicating whether the current environment allows storing URLs enabling the corresponding upload to be resumed. This value will only yield to true if we are in a browser environment which provides access to the localStorage object or when using Node.js, where the local disk could be used. Please be aware that in some cases, e.g. a sandboxed iframe, the Web Storage API is provided but cannot be used without causing security errors. In these special situations or if no Web Storage API is available, canStoreURLs is set to false.
+A boolean indicating whether the current environment allows storing URLs enabling the corresponding upload to be resumed. The Web Storage API is provided but cannot be used without causing security errors. In these special situations or if no Web Storage API is available, canStoreURLs is set to false.
 
 ## TusClient.GetFileInputElement(ElementReference htmlElement)
 _return value :_ ```FileInputElement``` <br><br>
